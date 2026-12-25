@@ -66,3 +66,5 @@ def main():
  os.makedirs(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),exist_ok=True)
  open(os.environ.get('MAKEFUN_OUTPUT_DIR','/output')+'/'+inp[:-3]+'.out','w').write('\n'.join(out)+'\n')
 if __name__=='__main__':main()
+
+// rev2
