@@ -67,4 +67,4 @@ def main():
  open(os.environ.get('MAKEFUN_OUTPUT_DIR','/output')+'/'+inp[:-3]+'.out','w').write('\n'.join(out)+'\n')
 if __name__=='__main__':main()
 
-// rev2
+# rev2
